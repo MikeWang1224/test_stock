@@ -1,0 +1,2 @@
+﻿forecast_file,forecast_asof_date,t,t1,close_t,pred_t1,actual_t1,direction_pred,direction_actual,aligned
+2026-12-15_2408.TW_forecast.csv,2026-12-15,2026-12-14,2026-12-15,286.5,284.7228758633137,278.5,-1,-1,True
